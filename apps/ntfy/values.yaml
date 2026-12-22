@@ -2,7 +2,7 @@
 # yaml-language-server: $schema=./values.schema.json
 image:
   repository: docker.io/binwiederhier/ntfy
-  tag: v2.26.0@sha256:a6d335064ae927c4dbef118e1fa39656b3d2e01472b2a82af5915d5cebfe815f
+  tag: v2.39.0@sha256:0d9454429e6ae94723076da75068319e9ad6a9a0d1a4cf73004ba9f21a48e16d
   pullPolicy: IfNotPresent
 persistence:
   config:
